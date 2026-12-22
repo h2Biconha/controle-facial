@@ -5,7 +5,7 @@ analise = Analysis(
     binaries=collect_dynamic_libs("mediapipe"),
     datas=[("face_landmarker.task", ".")],
     hiddenimports=["mediapipe.tasks.c"],
-    excludes=["tkinter", "PIL.AvifImagePlugin", "PIL._avif"],
+    excludes=["PIL.AvifImagePlugin", "PIL._avif"],
     hooksconfig={"matplotlib": {"backends": ["Agg"]}},
 )
 # Somente webcams locais (MSMF ou DirectShow). Não abrimos arquivos de vídeo.
